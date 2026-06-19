@@ -1,0 +1,9 @@
+# Entorno
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Logs generados (no versionar datos de sesión)
+logs/

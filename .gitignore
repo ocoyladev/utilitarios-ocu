@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Entornos / secretos
+.env
+.env.*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
